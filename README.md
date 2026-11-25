@@ -1,3 +1,3 @@
 # apps
 
-Static support and privacy pages for Holdcut and Collaged, served by GitHub Pages.
+Static support and privacy pages for Holdcut, Collaged, and Panfluter, served by GitHub Pages.
